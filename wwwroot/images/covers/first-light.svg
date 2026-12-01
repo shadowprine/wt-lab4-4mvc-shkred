@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" role="img" aria-label="First Light">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3b214c"/><stop offset="1" stop-color="#ffb76d"/></linearGradient><radialGradient id="glow"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
+<rect width="600" height="420" fill="url(#g)"/><circle cx="450" cy="95" r="180" fill="url(#glow)" opacity=".55"/><circle cx="130" cy="330" r="155" fill="#fff" opacity=".07"/><path d="M0 280 C100 170 200 340 310 190 S480 100 600 220" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="3"/><path d="M0 330 Q150 210 300 330 T600 300" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="2"/>
+<g fill="none" stroke="#fff" stroke-opacity=".55"><circle cx="300" cy="205" r="92" stroke-width="1.5"/><circle cx="300" cy="205" r="70" stroke-width="1"/><circle cx="300" cy="205" r="48" stroke-width="1"/></g><circle cx="300" cy="205" r="15" fill="#fff" fill-opacity=".8"/>
+<text x="34" y="355" fill="#fff" font-family="Arial,sans-serif" font-size="25" font-weight="700" letter-spacing="3">FIRST LIGHT</text><text x="36" y="385" fill="#fff" fill-opacity=".7" font-family="Arial,sans-serif" font-size="11" letter-spacing="5">MUSIC LIBRARY · 2026</text>
+</svg>
