@@ -12,18 +12,15 @@
     <header>
         <nav class="navbar navbar-expand-lg navbar-dark site-navbar">
             <div class="container">
-                <a class="navbar-brand d-flex align-items-center gap-2" asp-controller="Home" asp-action="Index">
-                    <span class="brand-icon"><i class="bi bi-soundwave"></i></span>
-                    <span class="brand-name">MUSIC<span>LIBRARY</span></span>
-                </a>
+                <a class="navbar-brand" asp-controller="Home" asp-action="Index">Music Library</a>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Открыть меню">
                     <span class="navbar-toggler-icon"></span>
                 </button>
                 <div class="collapse navbar-collapse" id="mainNav">
                     <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
-                        <li class="nav-item"><a class="nav-link" asp-controller="Home" asp-action="Index"><i class="bi bi-house-door me-1"></i>Главная</a></li>
-                        <li class="nav-item"><a class="nav-link" asp-controller="Tracks" asp-action="Index"><i class="bi bi-vinyl me-1"></i>Медиатека</a></li>
-                        <li class="nav-item ms-lg-2"><a class="btn btn-nav-add" asp-controller="Tracks" asp-action="Create"><i class="bi bi-plus-lg me-1"></i>Добавить трек</a></li>
+                        <li class="nav-item"><a class="nav-link" asp-controller="Home" asp-action="Index">Главная</a></li>
+                        <li class="nav-item"><a class="nav-link" asp-controller="Tracks" asp-action="Index">Медиатека</a></li>
+                        <li class="nav-item ms-lg-2"><a class="btn btn-outline-light" asp-controller="Tracks" asp-action="Create">Добавить трек</a></li>
                     </ul>
                 </div>
             </div>
