@@ -1,0 +1,5 @@
+@model int
+@{
+    ViewData["Title"] = "Страница не найдена";
+}
+<div class="empty-state text-center rounded-4 p-5"><div class="display-1 fw-bold text-purple">@Model</div><h1 class="h3 mt-2">Страница не найдена</h1><p class="text-secondary">Запрошенная запись или страница отсутствует в медиатеке.</p><a asp-controller="Tracks" asp-action="Index" class="btn btn-primary rounded-pill">Вернуться в медиатеку</a></div>

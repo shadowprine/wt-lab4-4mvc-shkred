@@ -1,0 +1,49 @@
+@model HomeViewModel
+@{
+    ViewData["Title"] = "Главная";
+}
+
+<section class="hero-panel rounded-4 overflow-hidden mb-4 mb-lg-5">
+    <div class="row g-0 align-items-center">
+        <div class="col-lg-7 p-4 p-md-5">
+            <div class="eyebrow mb-3"><span class="eyebrow-dot"></span> ВАША МУЗЫКА В ОДНОМ МЕСТЕ</div>
+            <h1 class="hero-title">Слушай. Открывай.<br /><span>Сохраняй любимое.</span></h1>
+            <p class="hero-copy mt-3 mb-4">Управляйте своей музыкальной коллекцией: находите треки, знакомьтесь с альбомами и собирайте собственную медиатеку.</p>
+            <a class="btn btn-hero btn-lg" asp-controller="Tracks" asp-action="Index">Открыть медиатеку <i class="bi bi-arrow-up-right ms-2"></i></a>
+        </div>
+        <div class="col-lg-5 hero-art-wrap">
+            <div class="hero-art-orbit orbit-one"></div>
+            <div class="hero-art-orbit orbit-two"></div>
+            <div class="hero-art-disc"><div class="disc-center"><i class="bi bi-soundwave"></i></div></div>
+            <div class="hero-art-note note-one"><i class="bi bi-music-note-beamed"></i></div>
+            <div class="hero-art-note note-two"><i class="bi bi-headphones"></i></div>
+        </div>
+    </div>
+</section>
+
+<section class="row g-3 mb-4 mb-lg-5">
+    <div class="col-12 col-md-4"><div class="stat-card"><span class="stat-icon purple"><i class="bi bi-music-note-list"></i></span><div><div class="stat-value">@Model.TotalTracks</div><div class="stat-label">треков в каталоге</div></div></div></div>
+    <div class="col-12 col-md-4"><div class="stat-card"><span class="stat-icon blue"><i class="bi bi-mic"></i></span><div><div class="stat-value">@Model.TotalArtists</div><div class="stat-label">исполнителей</div></div></div></div>
+    <div class="col-12 col-md-4"><div class="stat-card"><span class="stat-icon orange"><i class="bi bi-disc"></i></span><div><div class="stat-value">@Model.TotalGenres</div><div class="stat-label">музыкальных жанра</div></div></div></div>
+</section>
+
+<section class="section-heading d-flex justify-content-between align-items-end mb-3">
+    <div><div class="eyebrow text-purple">ПОСЛУШАЙТЕ</div><h2 class="section-title mb-0">В центре внимания</h2></div>
+    <a class="text-link d-none d-sm-inline-flex" asp-controller="Tracks" asp-action="Index">Вся медиатека <i class="bi bi-arrow-right ms-2"></i></a>
+</section>
+<div class="row g-3 g-lg-4">
+    @foreach (Track track in Model.FeaturedTracks)
+    {
+        <div class="col-12 col-md-4">
+            <article class="feature-card h-100">
+                <img src="@track.CoverImage" class="feature-cover" alt="Обложка @track.AlbumTitle" />
+                <div class="p-3 p-lg-4">
+                    <div class="d-flex justify-content-between align-items-center mb-2"><span class="genre-pill">@track.Genre</span><span class="duration-label">@track.DurationText</span></div>
+                    <h3 class="feature-title">@track.Title</h3>
+                    <p class="feature-artist mb-3">@track.ArtistName · @track.ReleaseYear</p>
+                    <a asp-controller="Tracks" asp-action="Details" asp-route-id="@track.Id" class="btn btn-outline-dark btn-sm rounded-pill px-3">Подробнее</a>
+                </div>
+            </article>
+        </div>
+    }
+</div>

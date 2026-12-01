@@ -1,0 +1,12 @@
+@model Track
+@{
+    ViewData["Title"] = "Удалить трек";
+}
+<div class="row justify-content-center"><div class="col-12 col-lg-8"><div class="delete-card card border-0 shadow-sm rounded-4 overflow-hidden"><div class="card-body p-4 p-lg-5 text-center">
+    <div class="delete-icon mx-auto mb-3"><i class="bi bi-trash3"></i></div>
+    <div class="eyebrow text-danger">УДАЛЕНИЕ ЗАПИСИ</div><h1 class="h2 mt-2">Удалить этот трек?</h1>
+    <img src="@Model.CoverImage" class="delete-cover my-3" alt="Обложка @Model.AlbumTitle" />
+    <h2 class="h4 mb-1">@Model.Title</h2><p class="text-secondary">@Model.ArtistName · @Model.AlbumTitle</p>
+    <p class="text-secondary">Запись будет удалена из текущей медиатеки. Это действие нельзя отменить.</p>
+    <form asp-action="Delete" asp-route-id="@Model.Id" method="post" class="d-flex justify-content-center flex-wrap gap-2 mt-4"><button type="submit" class="btn btn-danger rounded-pill px-4">Да, удалить</button><a asp-action="Details" asp-route-id="@Model.Id" class="btn btn-light rounded-pill px-4">Отмена</a></form>
+</div></div></div></div>
